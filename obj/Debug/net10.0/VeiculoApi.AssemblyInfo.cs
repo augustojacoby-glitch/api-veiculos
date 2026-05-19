@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VeiculoApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+924c26d0c7055f10bbaee0a8c260fd67b170dd60")]
 [assembly: System.Reflection.AssemblyProductAttribute("VeiculoApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VeiculoApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

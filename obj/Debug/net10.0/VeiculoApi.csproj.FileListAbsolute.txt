@@ -60,3 +60,4 @@ c:\Users\augus\GameApi\VeiculoApi\obj\Debug\net10.0\refint\VeiculoApi.dll
 c:\Users\augus\GameApi\VeiculoApi\obj\Debug\net10.0\VeiculoApi.pdb
 C:\Users\augus\GameApi\VeiculoApi\obj\Debug\net10.0\VeiculoApi.genruntimeconfig.cache
 C:\Users\augus\GameApi\VeiculoApi\obj\Debug\net10.0\ref\VeiculoApi.dll
+c:\Users\augus\GameApi\VeiculoApi\obj\Debug\net10.0\VeiculoApi.sourcelink.json
